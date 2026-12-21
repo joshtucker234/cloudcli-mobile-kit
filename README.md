@@ -71,3 +71,8 @@ To try the toolbar on a desktop browser, open `http://localhost:3001/?termhelper
 - **Logs:** `~/.cloudcli/server.log`. Restart with `Start-ScheduledTask CloudCLI`.
 - **Security:** CloudCLI's Shell tab is a remote shell on your machine. Keep port 3001 reachable only over
   Tailscale or a trusted LAN, never a public tunnel.
+
+## License
+
+MIT for the files in this repo. CloudCLI itself is a separate project under AGPL-3.0. This kit doesn't include
+any of its code; it only adds a script tag to your local install at runtime.
