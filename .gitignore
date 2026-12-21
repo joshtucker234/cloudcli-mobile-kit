@@ -1,0 +1,8 @@
+# Runtime output and anything machine-specific
+*.log
+*.log.old
+*.db
+*.db-*
+.env
+.env.*
+node_modules/
